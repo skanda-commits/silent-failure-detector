@@ -1,0 +1,46 @@
+{
+    "watchdog_validation_accuracy": 0.5446666666666666,
+    "watchdog_validation_precision": 0.4665071770334928,
+    "watchdog_validation_recall": 0.9766277128547579,
+    "watchdog_validation_f1_score": 0.6314085267134377,
+    "watchdog_validation_f2_score": 0.8013698630136986,
+    "watchdog_validation_auroc": 0.7561474080922885,
+    "watchdog_validation_average_precision": 0.627586762232034,
+    "optimized_failure_threshold": 0.09857186675071716,
+    "ood_distance_threshold": 3.77414822101593,
+    "mahalanobis_ood_threshold": 17.27037368048609,
+    "confusion_matrix": [
+        [
+            232,
+            669
+        ],
+        [
+            14,
+            585
+        ]
+    ],
+    "true_negatives": 232,
+    "false_positives": 669,
+    "false_negatives": 14,
+    "true_positives": 585,
+    "classification_report": "                      precision    recall  f1-score   support\n\n  Correct Prediction       0.94      0.26      0.40       901\nIncorrect Prediction       0.47      0.98      0.63       599\n\n            accuracy                           0.54      1500\n           macro avg       0.70      0.62      0.52      1500\n        weighted avg       0.75      0.54      0.50      1500\n",
+    "feature_importance": {
+        "low_confidence": 0.3525983989238739,
+        "entropy": 0.27249249815940857,
+        "embedding_distance": 0.09708061814308167,
+        "mahalanobis_distance": 0.09482323378324509,
+        "mc_dropout_variance": 0.0916472002863884,
+        "stochastic_disagreement": 0.09135811775922775
+    },
+    "monitoring_signals": [
+        "entropy",
+        "low_confidence",
+        "mc_dropout_variance",
+        "stochastic_disagreement",
+        "embedding_distance",
+        "mahalanobis_distance"
+    ],
+    "training_error_rate": 0.4074285714285714,
+    "validation_error_rate": 0.3993333333333333,
+    "note": "Failure threshold selected using watchdog validation data. Both OOD thresholds are calibrated using clean CIFAR-10 validation distances. External OOD performance requires separate testing. The CIFAR-10 test set was used for watchdog development. Metrics may be optimistic because threshold selection and evaluation use the same validation set."
+}

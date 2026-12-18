@@ -1,0 +1,22 @@
+{
+    "dataset": "CIFAR-10-C",
+    "corruption_types": 19,
+    "severity_levels": 5,
+    "benchmark_groups": 95,
+    "total_images_evaluated": 950000,
+    "fixed_watchdog_threshold": 0.228048,
+    "mean_metrics_across_95_groups": {
+        "cnn_deterministic_accuracy": 0.5419621052631579,
+        "cnn_mc_accuracy": 0.538955789473684,
+        "watchdog_precision": 0.5357999535424439,
+        "watchdog_recall": 0.9203279229796949,
+        "watchdog_f1": 0.6707990595655805,
+        "watchdog_f2": 0.7982206307830191,
+        "watchdog_roc_auc": 0.7124795158147669,
+        "watchdog_average_precision": 0.6380826330202131,
+        "false_positive_rate": 0.678309106713766
+    },
+    "minimum_cnn_accuracy": 0.1883,
+    "maximum_cnn_accuracy": 0.6736,
+    "total_runtime_seconds": 2209.55
+}

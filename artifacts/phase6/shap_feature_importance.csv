@@ -1,0 +1,7 @@
+feature,mean_absolute_shap_value
+low_confidence,1.1365796
+entropy,0.23172164
+embedding_distance,0.21826059
+mc_dropout_variance,0.15860613
+mahalanobis_distance,0.1383869
+stochastic_disagreement,0.09607412

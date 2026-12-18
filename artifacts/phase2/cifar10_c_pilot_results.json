@@ -1,0 +1,24 @@
+[
+    {
+        "cnn_deterministic_accuracy": 0.641,
+        "cnn_mc_accuracy": 0.644,
+        "watchdog_accuracy": 0.563,
+        "watchdog_balanced_accuracy": 0.6381027985204829,
+        "watchdog_precision": 0.44382801664355065,
+        "watchdog_recall": 0.898876404494382,
+        "watchdog_f1": 0.5942432683379758,
+        "watchdog_f2": 0.745920745920746,
+        "watchdog_roc_auc": 0.7405436527322213,
+        "watchdog_average_precision": 0.5698483888248128,
+        "false_positive_rate": 0.6226708074534162,
+        "true_negatives": 243,
+        "false_positives": 401,
+        "false_negatives": 36,
+        "true_positives": 320,
+        "failure_threshold": 0.228048,
+        "samples": 1000,
+        "corruption": "gaussian_noise",
+        "severity": 1,
+        "runtime_seconds": 2.04
+    }
+]

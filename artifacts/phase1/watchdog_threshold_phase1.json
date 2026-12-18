@@ -1,0 +1,18 @@
+{
+    "threshold": 0.22804762423038483,
+    "optimization_metric": "F2-score",
+    "beta": 2.0,
+    "tie_breaking": [
+        "higher F2-score",
+        "higher precision",
+        "higher threshold"
+    ],
+    "calibration_samples": 1500,
+    "calibration_failure_rate": 0.31666666666666665,
+    "calibration_f2_score": 0.7606490872210954,
+    "calibration_precision": 0.42533081285444235,
+    "calibration_recall": 0.9473684210526315,
+    "model_file": "watchdog_phase1.joblib",
+    "calibration_data_file": "threshold_calibration_data.npz",
+    "random_seed": 42
+}

@@ -1,0 +1,30 @@
+{
+    "dataset": "CIFAR-10 vs CIFAR-100",
+    "id_samples": 10000,
+    "ood_samples": 10000,
+    "nearest_neighbour": {
+        "auroc": 0.51892107,
+        "average_precision": 0.5218702406457477,
+        "false_positive_rate": 0.015,
+        "ood_recall": 0.0241,
+        "threshold": 3.77414822101593
+    },
+    "mahalanobis": {
+        "auroc": 0.522389185,
+        "average_precision": 0.5407012442136641,
+        "false_positive_rate": 0.0109,
+        "ood_recall": 0.0321,
+        "threshold": 17.27037368048609
+    },
+    "msp": {
+        "auroc": 0.6808676499999999,
+        "average_precision": 0.6379140889413588,
+        "false_positive_rate": 0.0127,
+        "ood_recall": 0.0289,
+        "threshold": 0.7764758467674255
+    },
+    "combined_distance": {
+        "false_positive_rate": 0.0201,
+        "ood_recall": 0.0406
+    }
+}

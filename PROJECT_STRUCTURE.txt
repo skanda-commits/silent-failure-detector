@@ -1,0 +1,10 @@
+silent_failure_detector/
+├── app.py
+├── train_all.py
+├── requirements.txt
+├── README.md
+├── src/
+│   ├── model.py
+│   ├── data.py
+│   └── monitoring.py
+└── artifacts/              # generated after training

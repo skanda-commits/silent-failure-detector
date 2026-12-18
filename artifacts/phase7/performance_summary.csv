@@ -1,0 +1,8 @@
+metric,value,unit
+CNN official test accuracy,0.6748,fraction
+Watchdog accuracy,0.5761,fraction
+Watchdog precision,0.4327542729055758,fraction
+Watchdog recall,0.9420555047270509,fraction
+Watchdog F1,0.5930690217913027,fraction
+Watchdog ROC-AUC,0.7704025549502569,fraction
+CIFAR-10-C CNN accuracy,0.5419621052631579,fraction

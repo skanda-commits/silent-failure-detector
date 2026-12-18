@@ -1,0 +1,241 @@
+{
+    "project": "Silent Failure Detector",
+    "evaluation_phase": 7,
+    "generated_at": "2026-12-18T21:00:49.322499+05:30",
+    "phase1": {
+        "cnn": {
+            "test_samples": 10000,
+            "deterministic_accuracy": 0.6748,
+            "deterministic_accuracy_percent": 67.48,
+            "deterministic_loss": 0.918508348941803,
+            "mc_dropout_accuracy": 0.6721,
+            "test_set_used_for_training_or_tuning": false
+        },
+        "watchdog": {
+            "accuracy": 0.5761,
+            "balanced_accuracy": 0.66980769582432,
+            "precision": 0.4327542729055758,
+            "recall": 0.9420555047270509,
+            "f1_score": 0.5930690217913027,
+            "f2_score": 0.7625654191764589,
+            "roc_auc": 0.7704025549502569,
+            "average_precision": 0.5709739215972583,
+            "false_positives": 4049,
+            "false_negatives": 190,
+            "true_positives": 3089,
+            "true_negatives": 2672,
+            "fixed_threshold": 0.22804762423038483
+        },
+        "threshold_calibration": {
+            "threshold": 0.22804762423038483,
+            "optimization_metric": "F2-score",
+            "calibration_samples": 1500,
+            "calibration_f2": 0.7606490872210954,
+            "calibration_precision": 0.42533081285444235,
+            "calibration_recall": 0.9473684210526315
+        }
+    },
+    "data_splits": {
+        "random_seed": 42,
+        "class_distribution": {
+            "cnn_train": {
+                "airplane": 4000,
+                "automobile": 4000,
+                "bird": 4000,
+                "cat": 4000,
+                "deer": 4000,
+                "dog": 4000,
+                "frog": 4000,
+                "horse": 4000,
+                "ship": 4000,
+                "truck": 4000
+            },
+            "cnn_validation": {
+                "airplane": 400,
+                "automobile": 400,
+                "bird": 400,
+                "cat": 400,
+                "deer": 400,
+                "dog": 400,
+                "frog": 400,
+                "horse": 400,
+                "ship": 400,
+                "truck": 400
+            },
+            "watchdog_train": {
+                "airplane": 300,
+                "automobile": 300,
+                "bird": 300,
+                "cat": 300,
+                "deer": 300,
+                "dog": 300,
+                "frog": 300,
+                "horse": 300,
+                "ship": 300,
+                "truck": 300
+            },
+            "watchdog_validation": {
+                "airplane": 150,
+                "automobile": 150,
+                "bird": 150,
+                "cat": 150,
+                "deer": 150,
+                "dog": 150,
+                "frog": 150,
+                "horse": 150,
+                "ship": 150,
+                "truck": 150
+            },
+            "threshold_calibration": {
+                "airplane": 150,
+                "automobile": 150,
+                "bird": 150,
+                "cat": 150,
+                "deer": 150,
+                "dog": 150,
+                "frog": 150,
+                "horse": 150,
+                "ship": 150,
+                "truck": 150
+            }
+        },
+        "split_sizes": {
+            "cnn_train": 40000,
+            "cnn_validation": 4000,
+            "watchdog_train": 3000,
+            "watchdog_validation": 1500,
+            "threshold_calibration": 1500
+        }
+    },
+    "phase2": {
+        "dataset": "CIFAR-10-C",
+        "corruption_types": 19,
+        "severity_levels": 5,
+        "benchmark_groups": 95,
+        "total_images_evaluated": 950000,
+        "mean_metrics": {
+            "cnn_deterministic_accuracy": 0.5419621052631579,
+            "cnn_mc_accuracy": 0.538955789473684,
+            "watchdog_precision": 0.5357999535424439,
+            "watchdog_recall": 0.9203279229796949,
+            "watchdog_f1": 0.6707990595655805,
+            "watchdog_f2": 0.7982206307830191,
+            "watchdog_roc_auc": 0.7124795158147669,
+            "watchdog_average_precision": 0.6380826330202131,
+            "false_positive_rate": 0.678309106713766
+        },
+        "minimum_accuracy": 0.1883,
+        "maximum_accuracy": 0.6736,
+        "runtime_seconds": 2209.55
+    },
+    "phase3": {
+        "models": [
+            {
+                "model": "SmallCNN",
+                "checkpoint_epoch": 10,
+                "validation_accuracy_percent": 67.825,
+                "validation_loss": 0.9279296884536743,
+                "parameters": 94538,
+                "checkpoint_size_mb": 0.36470890045166016,
+                "inference_time_ms": 0.37591595000048983,
+                "images_per_second": 2660.169114927677
+            },
+            {
+                "model": "DeeperCNN",
+                "checkpoint_epoch": 4,
+                "validation_accuracy_percent": 75.225,
+                "validation_loss": 0.7079448914527893,
+                "parameters": 1148874,
+                "checkpoint_size_mb": 4.402260780334473,
+                "inference_time_ms": 2.0795702499999607,
+                "images_per_second": 480.8685833046606
+            }
+        ],
+        "deeper_cnn_training_status": "interrupted_after_epoch_4",
+        "comparison_caveat": "DeeperCNN training was interrupted after four epochs. The comparison is descriptive and not a fully controlled architecture benchmark."
+    },
+    "phase4": [
+        {
+            "model": "SmallCNN",
+            "temperature": 0.9815992712974548,
+            "evaluation_samples": 750,
+            "accuracy_before": 0.6880000233650208,
+            "accuracy_after": 0.6880000233650208,
+            "nll_before": 0.8413638472557068,
+            "nll_after": 0.8388164043426514,
+            "brier_before": 0.41603392362594604,
+            "brier_after": 0.4152834415435791,
+            "ece_before": 0.052100160687333814,
+            "ece_after": 0.05226024810043474
+        },
+        {
+            "model": "DeeperCNN",
+            "temperature": 1.1036267280578613,
+            "evaluation_samples": 750,
+            "accuracy_before": 0.7879999876022339,
+            "accuracy_after": 0.7879999876022339,
+            "nll_before": 0.6199135780334473,
+            "nll_after": 0.6137623190879822,
+            "brier_before": 0.30275845527648926,
+            "brier_after": 0.30053362250328064,
+            "ece_before": 0.04394482758944441,
+            "ece_after": 0.03027777484515541
+        }
+    ],
+    "phase5": {
+        "synthetic_simulation": true,
+        "total_predictions": 150,
+        "window_predictions": 50,
+        "labeled_predictions": 50,
+        "average_confidence": 0.8512,
+        "average_entropy": 0.3136,
+        "average_failure_risk": 0.1629,
+        "observed_accuracy": 0.8,
+        "observed_failure_rate": 0.2,
+        "active_alerts_at_end": 0,
+        "alert_events": 12,
+        "note": "Results come from a synthetic monitoring simulation, not a live deployment."
+    },
+    "phase6": {
+        "validation_samples": 1500,
+        "watchdog_validation_accuracy": 0.7173333333333334,
+        "mean_failure_risk": 0.4267940819263458,
+        "observed_failure_rate": 0.31666666666666665,
+        "feature_importance": [
+            {
+                "feature": "low_confidence",
+                "mean_absolute_shap": 1.1365796327590942
+            },
+            {
+                "feature": "entropy",
+                "mean_absolute_shap": 0.2317216396331787
+            },
+            {
+                "feature": "embedding_distance",
+                "mean_absolute_shap": 0.21826058626174927
+            },
+            {
+                "feature": "mc_dropout_variance",
+                "mean_absolute_shap": 0.1586061269044876
+            },
+            {
+                "feature": "mahalanobis_distance",
+                "mean_absolute_shap": 0.13838690519332886
+            },
+            {
+                "feature": "stochastic_disagreement",
+                "mean_absolute_shap": 0.09607411921024323
+            }
+        ],
+        "explained_output": "Raw binary classification margin/log-odds for failure class (class 1)"
+    },
+    "limitations": [
+        "Watchdog has a high false-positive rate.",
+        "Architecture comparison is incomplete because DeeperCNN training was interrupted.",
+        "Probability calibration used only 750 evaluation samples per model.",
+        "Time-series monitoring was tested using synthetic data.",
+        "SHAP values explain raw model margins, not probabilities.",
+        "OOD detection does not guarantee semantic correctness.",
+        "CIFAR-10-C results are descriptive averages, not standardized mean corruption error."
+    ]
+}

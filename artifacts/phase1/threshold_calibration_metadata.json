@@ -1,0 +1,19 @@
+{
+    "experiment": "Phase 1 threshold calibration data",
+    "random_seed": 42,
+    "samples": 1500,
+    "correct_predictions": 1025,
+    "incorrect_predictions": 475,
+    "failure_rate_percent": 31.666666666666668,
+    "features": [
+        "entropy",
+        "low_confidence",
+        "mc_dropout_variance",
+        "stochastic_disagreement",
+        "embedding_distance",
+        "mahalanobis_distance"
+    ],
+    "mc_dropout_passes": 8,
+    "cnn_checkpoint": "C:\\Users\\bhats\\OneDrive\\Desktop\\ML project\\silent_failure_detector\\artifacts\\phase1\\base_model_phase1.pt",
+    "official_test_set_used": false
+}

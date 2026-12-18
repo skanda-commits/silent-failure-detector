@@ -1,0 +1,243 @@
+{
+    "dataset": "CIFAR-10-C",
+    "validation_status": "PASSED",
+    "corruption_count": 19,
+    "severity_levels": 5,
+    "images_per_severity": 10000,
+    "images_per_corruption": 50000,
+    "total_corrupted_images": 950000,
+    "labels_shape": [
+        50000
+    ],
+    "images_per_class_per_severity": 1000,
+    "corruptions": [
+        {
+            "corruption": "brightness",
+            "shape": [
+                50000,
+                32,
+                32,
+                3
+            ],
+            "dtype": "uint8",
+            "images_per_severity": 10000,
+            "severity_levels": 5
+        },
+        {
+            "corruption": "contrast",
+            "shape": [
+                50000,
+                32,
+                32,
+                3
+            ],
+            "dtype": "uint8",
+            "images_per_severity": 10000,
+            "severity_levels": 5
+        },
+        {
+            "corruption": "defocus_blur",
+            "shape": [
+                50000,
+                32,
+                32,
+                3
+            ],
+            "dtype": "uint8",
+            "images_per_severity": 10000,
+            "severity_levels": 5
+        },
+        {
+            "corruption": "elastic_transform",
+            "shape": [
+                50000,
+                32,
+                32,
+                3
+            ],
+            "dtype": "uint8",
+            "images_per_severity": 10000,
+            "severity_levels": 5
+        },
+        {
+            "corruption": "fog",
+            "shape": [
+                50000,
+                32,
+                32,
+                3
+            ],
+            "dtype": "uint8",
+            "images_per_severity": 10000,
+            "severity_levels": 5
+        },
+        {
+            "corruption": "frost",
+            "shape": [
+                50000,
+                32,
+                32,
+                3
+            ],
+            "dtype": "uint8",
+            "images_per_severity": 10000,
+            "severity_levels": 5
+        },
+        {
+            "corruption": "gaussian_blur",
+            "shape": [
+                50000,
+                32,
+                32,
+                3
+            ],
+            "dtype": "uint8",
+            "images_per_severity": 10000,
+            "severity_levels": 5
+        },
+        {
+            "corruption": "gaussian_noise",
+            "shape": [
+                50000,
+                32,
+                32,
+                3
+            ],
+            "dtype": "uint8",
+            "images_per_severity": 10000,
+            "severity_levels": 5
+        },
+        {
+            "corruption": "glass_blur",
+            "shape": [
+                50000,
+                32,
+                32,
+                3
+            ],
+            "dtype": "uint8",
+            "images_per_severity": 10000,
+            "severity_levels": 5
+        },
+        {
+            "corruption": "impulse_noise",
+            "shape": [
+                50000,
+                32,
+                32,
+                3
+            ],
+            "dtype": "uint8",
+            "images_per_severity": 10000,
+            "severity_levels": 5
+        },
+        {
+            "corruption": "jpeg_compression",
+            "shape": [
+                50000,
+                32,
+                32,
+                3
+            ],
+            "dtype": "uint8",
+            "images_per_severity": 10000,
+            "severity_levels": 5
+        },
+        {
+            "corruption": "motion_blur",
+            "shape": [
+                50000,
+                32,
+                32,
+                3
+            ],
+            "dtype": "uint8",
+            "images_per_severity": 10000,
+            "severity_levels": 5
+        },
+        {
+            "corruption": "pixelate",
+            "shape": [
+                50000,
+                32,
+                32,
+                3
+            ],
+            "dtype": "uint8",
+            "images_per_severity": 10000,
+            "severity_levels": 5
+        },
+        {
+            "corruption": "saturate",
+            "shape": [
+                50000,
+                32,
+                32,
+                3
+            ],
+            "dtype": "uint8",
+            "images_per_severity": 10000,
+            "severity_levels": 5
+        },
+        {
+            "corruption": "shot_noise",
+            "shape": [
+                50000,
+                32,
+                32,
+                3
+            ],
+            "dtype": "uint8",
+            "images_per_severity": 10000,
+            "severity_levels": 5
+        },
+        {
+            "corruption": "snow",
+            "shape": [
+                50000,
+                32,
+                32,
+                3
+            ],
+            "dtype": "uint8",
+            "images_per_severity": 10000,
+            "severity_levels": 5
+        },
+        {
+            "corruption": "spatter",
+            "shape": [
+                50000,
+                32,
+                32,
+                3
+            ],
+            "dtype": "uint8",
+            "images_per_severity": 10000,
+            "severity_levels": 5
+        },
+        {
+            "corruption": "speckle_noise",
+            "shape": [
+                50000,
+                32,
+                32,
+                3
+            ],
+            "dtype": "uint8",
+            "images_per_severity": 10000,
+            "severity_levels": 5
+        },
+        {
+            "corruption": "zoom_blur",
+            "shape": [
+                50000,
+                32,
+                32,
+                3
+            ],
+            "dtype": "uint8",
+            "images_per_severity": 10000,
+            "severity_levels": 5
+        }
+    ]
+}

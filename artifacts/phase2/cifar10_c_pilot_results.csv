@@ -1,0 +1,2 @@
+cnn_deterministic_accuracy,cnn_mc_accuracy,watchdog_accuracy,watchdog_balanced_accuracy,watchdog_precision,watchdog_recall,watchdog_f1,watchdog_f2,watchdog_roc_auc,watchdog_average_precision,false_positive_rate,true_negatives,false_positives,false_negatives,true_positives,failure_threshold,samples,corruption,severity,runtime_seconds
+0.641,0.644,0.563,0.6381027985204829,0.44382801664355065,0.898876404494382,0.5942432683379758,0.745920745920746,0.7405436527322213,0.5698483888248128,0.6226708074534162,243,401,36,320,0.228048,1000,gaussian_noise,1,2.04

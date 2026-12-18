@@ -1,0 +1,30 @@
+{
+    "experiment": "Phase 6 SHAP Explainability",
+    "timestamp": "2026-12-18T20:16:10.436530",
+    "shap_version": "0.51.0",
+    "model": "Phase 1 XGBoost Watchdog",
+    "explainer": "TreeExplainer",
+    "explained_output": "Raw binary classification margin/log-odds for failure class (class 1)",
+    "validation_samples": 1500,
+    "number_of_features": 6,
+    "feature_names": [
+        "entropy",
+        "low_confidence",
+        "mc_dropout_variance",
+        "stochastic_disagreement",
+        "embedding_distance",
+        "mahalanobis_distance"
+    ],
+    "watchdog_validation_accuracy": 0.7173333333333334,
+    "mean_failure_risk": 0.4267940819263458,
+    "observed_failure_rate": 0.31666666666666665,
+    "mean_absolute_shap_values": {
+        "low_confidence": 1.1365796327590942,
+        "entropy": 0.2317216396331787,
+        "embedding_distance": 0.21826058626174927,
+        "mc_dropout_variance": 0.1586061269044876,
+        "mahalanobis_distance": 0.13838690519332886,
+        "stochastic_disagreement": 0.09607411921024323
+    },
+    "mean_absolute_shap_values_sum": 1.979627251625061
+}

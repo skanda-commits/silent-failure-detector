@@ -1,0 +1,32 @@
+[
+    {
+        "model": "SmallCNN",
+        "checkpoint_epoch": 10,
+        "validation_samples": 4000,
+        "correct_predictions": 2713,
+        "incorrect_predictions": 1287,
+        "accuracy": 0.67825,
+        "accuracy_percent": 67.825,
+        "loss": 0.9279296884536743,
+        "trainable_parameters": 94538,
+        "checkpoint_size_mb": 0.36470890045166016,
+        "inference_time_seconds": 1.5036638000019593,
+        "inference_time_per_image_ms": 0.37591595000048983,
+        "images_per_second": 2660.169114927677
+    },
+    {
+        "model": "DeeperCNN",
+        "checkpoint_epoch": 4,
+        "validation_samples": 4000,
+        "correct_predictions": 3009,
+        "incorrect_predictions": 991,
+        "accuracy": 0.75225,
+        "accuracy_percent": 75.225,
+        "loss": 0.7079448914527893,
+        "trainable_parameters": 1148874,
+        "checkpoint_size_mb": 4.402260780334473,
+        "inference_time_seconds": 8.318280999999843,
+        "inference_time_per_image_ms": 2.0795702499999607,
+        "images_per_second": 480.8685833046606
+    }
+]

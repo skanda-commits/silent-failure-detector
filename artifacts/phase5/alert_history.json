@@ -1,0 +1,105 @@
+[
+    {
+        "event": "ACTIVATED",
+        "type": "HIGH_OBSERVED_FAILURE_RATE",
+        "level": "WARNING",
+        "message": "Observed prediction failure rate is elevated.",
+        "prediction_id": 10,
+        "timestamp": "2026-12-18T13:54:40.186744+00:00"
+    },
+    {
+        "event": "RESOLVED",
+        "type": "HIGH_OBSERVED_FAILURE_RATE",
+        "level": "WARNING",
+        "message": "HIGH_OBSERVED_FAILURE_RATE condition has returned to normal.",
+        "prediction_id": 15,
+        "timestamp": "2026-12-18T13:54:40.187759+00:00",
+        "started_at": "2026-12-18T13:54:40.186744+00:00"
+    },
+    {
+        "event": "ACTIVATED",
+        "type": "HIGH_OBSERVED_FAILURE_RATE",
+        "level": "WARNING",
+        "message": "Observed prediction failure rate is elevated.",
+        "prediction_id": 65,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00"
+    },
+    {
+        "event": "ACTIVATED",
+        "type": "DISTRIBUTION_DRIFT",
+        "level": "WARNING",
+        "message": "Prediction statistics have shifted from the baseline.",
+        "prediction_id": 72,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00"
+    },
+    {
+        "event": "SEVERITY_CHANGED",
+        "type": "HIGH_OBSERVED_FAILURE_RATE",
+        "previous_level": "WARNING",
+        "level": "CRITICAL",
+        "message": "Observed prediction failure rate is critical.",
+        "prediction_id": 76,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00"
+    },
+    {
+        "event": "ACTIVATED",
+        "type": "HIGH_FAILURE_RISK",
+        "level": "WARNING",
+        "message": "Watchdog indicates elevated failure risk.",
+        "prediction_id": 77,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00"
+    },
+    {
+        "event": "ACTIVATED",
+        "type": "LOW_CONFIDENCE",
+        "level": "WARNING",
+        "message": "Average prediction confidence is declining.",
+        "prediction_id": 93,
+        "timestamp": "2026-12-18T13:54:40.199383+00:00"
+    },
+    {
+        "event": "RESOLVED",
+        "type": "LOW_CONFIDENCE",
+        "level": "WARNING",
+        "message": "LOW_CONFIDENCE condition has returned to normal.",
+        "prediction_id": 117,
+        "timestamp": "2026-12-18T13:54:40.201910+00:00",
+        "started_at": "2026-12-18T13:54:40.199383+00:00"
+    },
+    {
+        "event": "SEVERITY_CHANGED",
+        "type": "HIGH_OBSERVED_FAILURE_RATE",
+        "previous_level": "CRITICAL",
+        "level": "WARNING",
+        "message": "Observed prediction failure rate is elevated.",
+        "prediction_id": 129,
+        "timestamp": "2026-12-18T13:54:40.203921+00:00"
+    },
+    {
+        "event": "RESOLVED",
+        "type": "HIGH_FAILURE_RISK",
+        "level": "WARNING",
+        "message": "HIGH_FAILURE_RISK condition has returned to normal.",
+        "prediction_id": 131,
+        "timestamp": "2026-12-18T13:54:40.203921+00:00",
+        "started_at": "2026-12-18T13:54:40.193709+00:00"
+    },
+    {
+        "event": "RESOLVED",
+        "type": "DISTRIBUTION_DRIFT",
+        "level": "WARNING",
+        "message": "DISTRIBUTION_DRIFT condition has returned to normal.",
+        "prediction_id": 140,
+        "timestamp": "2026-12-18T13:54:40.205922+00:00",
+        "started_at": "2026-12-18T13:54:40.193709+00:00"
+    },
+    {
+        "event": "RESOLVED",
+        "type": "HIGH_OBSERVED_FAILURE_RATE",
+        "level": "WARNING",
+        "message": "HIGH_OBSERVED_FAILURE_RATE condition has returned to normal.",
+        "prediction_id": 150,
+        "timestamp": "2026-12-18T13:54:40.206921+00:00",
+        "started_at": "2026-12-18T13:54:40.193709+00:00"
+    }
+]

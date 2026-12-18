@@ -1,0 +1,3 @@
+model,checkpoint_epoch,validation_samples,correct_predictions,incorrect_predictions,accuracy,accuracy_percent,loss,trainable_parameters,checkpoint_size_mb,inference_time_seconds,inference_time_per_image_ms,images_per_second
+SmallCNN,10,4000,2713,1287,0.67825,67.825,0.9279296884536743,94538,0.36470890045166016,1.5036638000019593,0.37591595000048983,2660.169114927677
+DeeperCNN,4,4000,3009,991,0.75225,75.225,0.7079448914527893,1148874,4.402260780334473,8.318280999999843,2.0795702499999607,480.8685833046606

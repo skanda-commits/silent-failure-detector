@@ -1,0 +1,12 @@
+{
+    "architecture": "DeeperCNN",
+    "epochs_completed": 4,
+    "best_epoch": 4,
+    "best_validation_accuracy": 0.75225,
+    "best_validation_accuracy_percent": 75.22,
+    "training_samples": 40000,
+    "validation_samples": 4000,
+    "random_seed": 42,
+    "training_status": "interrupted_after_epoch_4",
+    "note": "Only the best checkpoint metrics are available; complete per-epoch history was not saved."
+}

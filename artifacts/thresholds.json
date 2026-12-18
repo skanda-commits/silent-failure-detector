@@ -1,0 +1,11 @@
+{
+    "failure_risk_threshold": 0.09857186675071716,
+    "ood_distance_threshold": 3.77414822101593,
+    "mahalanobis_ood_threshold": 17.27037368048609,
+    "ood_percentile": 99,
+    "threshold_method": "F2 optimization on watchdog validation data",
+    "ood_method": "99th percentile of clean CIFAR-10 validation embedding distances",
+    "mahalanobis_method": "99th percentile of clean CIFAR-10 validation Mahalanobis distances",
+    "msp_ood_threshold": 0.7764758467674255,
+    "msp_method": "99th percentile of clean CIFAR-10 validation uncertainty"
+}

@@ -1,0 +1,1502 @@
+[
+    {
+        "prediction_id": 1,
+        "timestamp": "2026-12-18T13:54:40.185745+00:00",
+        "confidence": 0.8934890121389908,
+        "entropy": 0.32555137590082095,
+        "failure_risk": 0.3075793759734147,
+        "prediction": 0,
+        "true_label": 0,
+        "correct": 1
+    },
+    {
+        "prediction_id": 2,
+        "timestamp": "2026-12-18T13:54:40.185745+00:00",
+        "confidence": 0.9439055879091889,
+        "entropy": 0.4544558807961412,
+        "failure_risk": 0.2858192915830861,
+        "prediction": 6,
+        "true_label": 6,
+        "correct": 1
+    },
+    {
+        "prediction_id": 3,
+        "timestamp": "2026-12-18T13:54:40.185745+00:00",
+        "confidence": 0.8125964844738918,
+        "entropy": 0.2983192096930325,
+        "failure_risk": 0.32802949665458053,
+        "prediction": 7,
+        "true_label": 8,
+        "correct": 0
+    },
+    {
+        "prediction_id": 4,
+        "timestamp": "2026-12-18T13:54:40.185745+00:00",
+        "confidence": 0.8108535497068328,
+        "entropy": 0.24089548871391075,
+        "failure_risk": 0.21637543610475046,
+        "prediction": 6,
+        "true_label": 6,
+        "correct": 1
+    },
+    {
+        "prediction_id": 5,
+        "timestamp": "2026-12-18T13:54:40.185745+00:00",
+        "confidence": 0.9069077929981455,
+        "entropy": 0.4026657596488259,
+        "failure_risk": 0.2774263220256121,
+        "prediction": 7,
+        "true_label": 8,
+        "correct": 0
+    },
+    {
+        "prediction_id": 6,
+        "timestamp": "2026-12-18T13:54:40.185745+00:00",
+        "confidence": 0.9232802803305493,
+        "entropy": 0.46135339882950477,
+        "failure_risk": 0.10839161235559028,
+        "prediction": 3,
+        "true_label": 3,
+        "correct": 1
+    },
+    {
+        "prediction_id": 7,
+        "timestamp": "2026-12-18T13:54:40.186744+00:00",
+        "confidence": 0.7109509414468071,
+        "entropy": 0.21171579682701913,
+        "failure_risk": 0.25491468597273637,
+        "prediction": 9,
+        "true_label": 0,
+        "correct": 0
+    },
+    {
+        "prediction_id": 8,
+        "timestamp": "2026-12-18T13:54:40.186744+00:00",
+        "confidence": 0.781456339534538,
+        "entropy": 0.29818388241394755,
+        "failure_risk": 0.1908667433827424,
+        "prediction": 7,
+        "true_label": 7,
+        "correct": 1
+    },
+    {
+        "prediction_id": 9,
+        "timestamp": "2026-12-18T13:54:40.186744+00:00",
+        "confidence": 0.7324803763338679,
+        "entropy": 0.3402819704903735,
+        "failure_risk": 0.11807280471526524,
+        "prediction": 5,
+        "true_label": 5,
+        "correct": 1
+    },
+    {
+        "prediction_id": 10,
+        "timestamp": "2026-12-18T13:54:40.186744+00:00",
+        "confidence": 0.9081695490144593,
+        "entropy": 0.43010604080089965,
+        "failure_risk": 0.14370999241461233,
+        "prediction": 6,
+        "true_label": 6,
+        "correct": 1
+    },
+    {
+        "prediction_id": 11,
+        "timestamp": "2026-12-18T13:54:40.186744+00:00",
+        "confidence": 0.9011910893742004,
+        "entropy": 0.3049913516120698,
+        "failure_risk": 0.13649843117907323,
+        "prediction": 2,
+        "true_label": 2,
+        "correct": 1
+    },
+    {
+        "prediction_id": 12,
+        "timestamp": "2026-12-18T13:54:40.186744+00:00",
+        "confidence": 0.7499770506187771,
+        "entropy": 0.1529449079004022,
+        "failure_risk": 0.2860773132506415,
+        "prediction": 6,
+        "true_label": 6,
+        "correct": 1
+    },
+    {
+        "prediction_id": 13,
+        "timestamp": "2026-12-18T13:54:40.186744+00:00",
+        "confidence": 0.8762913446565838,
+        "entropy": 0.46229161240878713,
+        "failure_risk": 0.18767473266150198,
+        "prediction": 5,
+        "true_label": 5,
+        "correct": 1
+    },
+    {
+        "prediction_id": 14,
+        "timestamp": "2026-12-18T13:54:40.186744+00:00",
+        "confidence": 0.7286325183839933,
+        "entropy": 0.41736118471618866,
+        "failure_risk": 0.19132886184293973,
+        "prediction": 5,
+        "true_label": 5,
+        "correct": 1
+    },
+    {
+        "prediction_id": 15,
+        "timestamp": "2026-12-18T13:54:40.186744+00:00",
+        "confidence": 0.8912497143540064,
+        "entropy": 0.4038873280002363,
+        "failure_risk": 0.21607382019739874,
+        "prediction": 0,
+        "true_label": 0,
+        "correct": 1
+    },
+    {
+        "prediction_id": 16,
+        "timestamp": "2026-12-18T13:54:40.187759+00:00",
+        "confidence": 0.7077044586419848,
+        "entropy": 0.3246869556929449,
+        "failure_risk": 0.11437540184585876,
+        "prediction": 5,
+        "true_label": 5,
+        "correct": 1
+    },
+    {
+        "prediction_id": 17,
+        "timestamp": "2026-12-18T13:54:40.187759+00:00",
+        "confidence": 0.9133507683170414,
+        "entropy": 0.2435757943461363,
+        "failure_risk": 0.06749082250671981,
+        "prediction": 8,
+        "true_label": 8,
+        "correct": 1
+    },
+    {
+        "prediction_id": 18,
+        "timestamp": "2026-12-18T13:54:40.187759+00:00",
+        "confidence": 0.8654791286817237,
+        "entropy": 0.37281286093651134,
+        "failure_risk": 0.28516946273192406,
+        "prediction": 2,
+        "true_label": 2,
+        "correct": 1
+    },
+    {
+        "prediction_id": 19,
+        "timestamp": "2026-12-18T13:54:40.187759+00:00",
+        "confidence": 0.8015967153600176,
+        "entropy": 0.47560815386641386,
+        "failure_risk": 0.10009187597231117,
+        "prediction": 3,
+        "true_label": 3,
+        "correct": 1
+    },
+    {
+        "prediction_id": 20,
+        "timestamp": "2026-12-18T13:54:40.187759+00:00",
+        "confidence": 0.8805898376491126,
+        "entropy": 0.334750892100555,
+        "failure_risk": 0.09838153371008054,
+        "prediction": 0,
+        "true_label": 0,
+        "correct": 1
+    },
+    {
+        "prediction_id": 21,
+        "timestamp": "2026-12-18T13:54:40.187759+00:00",
+        "confidence": 0.7380780256782921,
+        "entropy": 0.42852815003109446,
+        "failure_risk": 0.18384688267220922,
+        "prediction": 1,
+        "true_label": 1,
+        "correct": 1
+    },
+    {
+        "prediction_id": 22,
+        "timestamp": "2026-12-18T13:54:40.187759+00:00",
+        "confidence": 0.8575706482797221,
+        "entropy": 0.29472504422135615,
+        "failure_risk": 0.0762949757948303,
+        "prediction": 3,
+        "true_label": 3,
+        "correct": 1
+    },
+    {
+        "prediction_id": 23,
+        "timestamp": "2026-12-18T13:54:40.188756+00:00",
+        "confidence": 0.9404744161373786,
+        "entropy": 0.5134322762830429,
+        "failure_risk": 0.2599121401432249,
+        "prediction": 4,
+        "true_label": 5,
+        "correct": 0
+    },
+    {
+        "prediction_id": 24,
+        "timestamp": "2026-12-18T13:54:40.188756+00:00",
+        "confidence": 0.8946877259914486,
+        "entropy": 0.4367560756635982,
+        "failure_risk": 0.1848084506431366,
+        "prediction": 2,
+        "true_label": 2,
+        "correct": 1
+    },
+    {
+        "prediction_id": 25,
+        "timestamp": "2026-12-18T13:54:40.188756+00:00",
+        "confidence": 0.7240977405383748,
+        "entropy": 0.5110409586175367,
+        "failure_risk": 0.18673288695008333,
+        "prediction": 7,
+        "true_label": 7,
+        "correct": 1
+    },
+    {
+        "prediction_id": 26,
+        "timestamp": "2026-12-18T13:54:40.188756+00:00",
+        "confidence": 0.844804892235474,
+        "entropy": 0.2207091131756927,
+        "failure_risk": 0.30698428522771265,
+        "prediction": 2,
+        "true_label": 2,
+        "correct": 1
+    },
+    {
+        "prediction_id": 27,
+        "timestamp": "2026-12-18T13:54:40.188756+00:00",
+        "confidence": 0.8798657389877341,
+        "entropy": 0.3228372159100415,
+        "failure_risk": 0.23819265221073294,
+        "prediction": 1,
+        "true_label": 1,
+        "correct": 1
+    },
+    {
+        "prediction_id": 28,
+        "timestamp": "2026-12-18T13:54:40.188756+00:00",
+        "confidence": 0.7211110802849723,
+        "entropy": 0.31632296086824385,
+        "failure_risk": 0.062484252158567746,
+        "prediction": 5,
+        "true_label": 5,
+        "correct": 1
+    },
+    {
+        "prediction_id": 29,
+        "timestamp": "2026-12-18T13:54:40.189417+00:00",
+        "confidence": 0.7824653030831963,
+        "entropy": 0.20780967554641877,
+        "failure_risk": 0.08102089031676549,
+        "prediction": 1,
+        "true_label": 1,
+        "correct": 1
+    },
+    {
+        "prediction_id": 30,
+        "timestamp": "2026-12-18T13:54:40.189417+00:00",
+        "confidence": 0.9312800295941992,
+        "entropy": 0.382424455880158,
+        "failure_risk": 0.15406094136045112,
+        "prediction": 5,
+        "true_label": 5,
+        "correct": 1
+    },
+    {
+        "prediction_id": 31,
+        "timestamp": "2026-12-18T13:54:40.189417+00:00",
+        "confidence": 0.7057009677574243,
+        "entropy": 0.5334236852965781,
+        "failure_risk": 0.19469103108287006,
+        "prediction": 4,
+        "true_label": 4,
+        "correct": 1
+    },
+    {
+        "prediction_id": 32,
+        "timestamp": "2026-12-18T13:54:40.189417+00:00",
+        "confidence": 0.82166458270954,
+        "entropy": 0.34628279774180837,
+        "failure_risk": 0.33134793649249483,
+        "prediction": 7,
+        "true_label": 7,
+        "correct": 1
+    },
+    {
+        "prediction_id": 33,
+        "timestamp": "2026-12-18T13:54:40.189417+00:00",
+        "confidence": 0.8183723502642384,
+        "entropy": 0.2567902652367574,
+        "failure_risk": 0.14947069920276565,
+        "prediction": 5,
+        "true_label": 5,
+        "correct": 1
+    },
+    {
+        "prediction_id": 34,
+        "timestamp": "2026-12-18T13:54:40.189417+00:00",
+        "confidence": 0.7054030199700826,
+        "entropy": 0.48051676967774315,
+        "failure_risk": 0.31884823155193,
+        "prediction": 5,
+        "true_label": 5,
+        "correct": 1
+    },
+    {
+        "prediction_id": 35,
+        "timestamp": "2026-12-18T13:54:40.189417+00:00",
+        "confidence": 0.8385090358847623,
+        "entropy": 0.19343029645417742,
+        "failure_risk": 0.2516720279119435,
+        "prediction": 1,
+        "true_label": 1,
+        "correct": 1
+    },
+    {
+        "prediction_id": 36,
+        "timestamp": "2026-12-18T13:54:40.189417+00:00",
+        "confidence": 0.8817486535717206,
+        "entropy": 0.4574589967670628,
+        "failure_risk": 0.08232228378676898,
+        "prediction": 2,
+        "true_label": 3,
+        "correct": 0
+    },
+    {
+        "prediction_id": 37,
+        "timestamp": "2026-12-18T13:54:40.189417+00:00",
+        "confidence": 0.7575534977237202,
+        "entropy": 0.1649650224704719,
+        "failure_risk": 0.216455740817445,
+        "prediction": 5,
+        "true_label": 6,
+        "correct": 0
+    },
+    {
+        "prediction_id": 38,
+        "timestamp": "2026-12-18T13:54:40.189417+00:00",
+        "confidence": 0.9020628680160754,
+        "entropy": 0.27685555712908616,
+        "failure_risk": 0.33586981852092346,
+        "prediction": 3,
+        "true_label": 3,
+        "correct": 1
+    },
+    {
+        "prediction_id": 39,
+        "timestamp": "2026-12-18T13:54:40.189417+00:00",
+        "confidence": 0.8287642823079286,
+        "entropy": 0.2523860362270411,
+        "failure_risk": 0.330813071014689,
+        "prediction": 1,
+        "true_label": 1,
+        "correct": 1
+    },
+    {
+        "prediction_id": 40,
+        "timestamp": "2026-12-18T13:54:40.191432+00:00",
+        "confidence": 0.8087742650007594,
+        "entropy": 0.5469502256223349,
+        "failure_risk": 0.31750317987647414,
+        "prediction": 1,
+        "true_label": 1,
+        "correct": 1
+    },
+    {
+        "prediction_id": 41,
+        "timestamp": "2026-12-18T13:54:40.191432+00:00",
+        "confidence": 0.9226981227196311,
+        "entropy": 0.5073786558791453,
+        "failure_risk": 0.2056575081159347,
+        "prediction": 4,
+        "true_label": 4,
+        "correct": 1
+    },
+    {
+        "prediction_id": 42,
+        "timestamp": "2026-12-18T13:54:40.191432+00:00",
+        "confidence": 0.8654153157919402,
+        "entropy": 0.29946309154948403,
+        "failure_risk": 0.07834000041845458,
+        "prediction": 3,
+        "true_label": 3,
+        "correct": 1
+    },
+    {
+        "prediction_id": 43,
+        "timestamp": "2026-12-18T13:54:40.191432+00:00",
+        "confidence": 0.7656151289807162,
+        "entropy": 0.5247252602135117,
+        "failure_risk": 0.12229117250170543,
+        "prediction": 0,
+        "true_label": 1,
+        "correct": 0
+    },
+    {
+        "prediction_id": 44,
+        "timestamp": "2026-12-18T13:54:40.191432+00:00",
+        "confidence": 0.7383210791561234,
+        "entropy": 0.2217073232630956,
+        "failure_risk": 0.22981483745625303,
+        "prediction": 1,
+        "true_label": 2,
+        "correct": 0
+    },
+    {
+        "prediction_id": 45,
+        "timestamp": "2026-12-18T13:54:40.191432+00:00",
+        "confidence": 0.7491086664286433,
+        "entropy": 0.2741294691600379,
+        "failure_risk": 0.2832214514723533,
+        "prediction": 3,
+        "true_label": 3,
+        "correct": 1
+    },
+    {
+        "prediction_id": 46,
+        "timestamp": "2026-12-18T13:54:40.191432+00:00",
+        "confidence": 0.7359743756378127,
+        "entropy": 0.1555745150832806,
+        "failure_risk": 0.11889680899965657,
+        "prediction": 9,
+        "true_label": 9,
+        "correct": 1
+    },
+    {
+        "prediction_id": 47,
+        "timestamp": "2026-12-18T13:54:40.191432+00:00",
+        "confidence": 0.8694146684032144,
+        "entropy": 0.19873300185141246,
+        "failure_risk": 0.2018989794861899,
+        "prediction": 9,
+        "true_label": 9,
+        "correct": 1
+    },
+    {
+        "prediction_id": 48,
+        "timestamp": "2026-12-18T13:54:40.191432+00:00",
+        "confidence": 0.7499439129150144,
+        "entropy": 0.4716498104729051,
+        "failure_risk": 0.2646221388847405,
+        "prediction": 6,
+        "true_label": 6,
+        "correct": 1
+    },
+    {
+        "prediction_id": 49,
+        "timestamp": "2026-12-18T13:54:40.191432+00:00",
+        "confidence": 0.7327644378893283,
+        "entropy": 0.19950152146013783,
+        "failure_risk": 0.32826876530195226,
+        "prediction": 0,
+        "true_label": 0,
+        "correct": 1
+    },
+    {
+        "prediction_id": 50,
+        "timestamp": "2026-12-18T13:54:40.191432+00:00",
+        "confidence": 0.8221460113378833,
+        "entropy": 0.4151456851054329,
+        "failure_risk": 0.33668697711409096,
+        "prediction": 3,
+        "true_label": 3,
+        "correct": 1
+    },
+    {
+        "prediction_id": 51,
+        "timestamp": "2026-12-18T13:54:40.191432+00:00",
+        "confidence": 0.9312021073280068,
+        "entropy": 0.15994379655450253,
+        "failure_risk": 0.2165594126980474,
+        "prediction": 1,
+        "true_label": 1,
+        "correct": 1
+    },
+    {
+        "prediction_id": 52,
+        "timestamp": "2026-12-18T13:54:40.191432+00:00",
+        "confidence": 0.7350848992659781,
+        "entropy": 0.31764572772652155,
+        "failure_risk": 0.3398695736429545,
+        "prediction": 6,
+        "true_label": 6,
+        "correct": 1
+    },
+    {
+        "prediction_id": 53,
+        "timestamp": "2026-12-18T13:54:40.191432+00:00",
+        "confidence": 0.9332558054000528,
+        "entropy": 0.47174436624518834,
+        "failure_risk": 0.19021448046658745,
+        "prediction": 6,
+        "true_label": 6,
+        "correct": 1
+    },
+    {
+        "prediction_id": 54,
+        "timestamp": "2026-12-18T13:54:40.191432+00:00",
+        "confidence": 0.7272859991914337,
+        "entropy": 0.4817714459530945,
+        "failure_risk": 0.2890451264975485,
+        "prediction": 7,
+        "true_label": 7,
+        "correct": 1
+    },
+    {
+        "prediction_id": 55,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00",
+        "confidence": 0.8326923976497633,
+        "entropy": 0.3924063282800044,
+        "failure_risk": 0.3103216861328033,
+        "prediction": 7,
+        "true_label": 7,
+        "correct": 1
+    },
+    {
+        "prediction_id": 56,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00",
+        "confidence": 0.7935460108517957,
+        "entropy": 0.320352834549404,
+        "failure_risk": 0.24557930767399228,
+        "prediction": 6,
+        "true_label": 7,
+        "correct": 0
+    },
+    {
+        "prediction_id": 57,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00",
+        "confidence": 0.8134742205190749,
+        "entropy": 0.24913582518054325,
+        "failure_risk": 0.12099870889927435,
+        "prediction": 9,
+        "true_label": 0,
+        "correct": 0
+    },
+    {
+        "prediction_id": 58,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00",
+        "confidence": 0.7263195199635312,
+        "entropy": 0.17662354278207126,
+        "failure_risk": 0.22833009912693553,
+        "prediction": 7,
+        "true_label": 7,
+        "correct": 1
+    },
+    {
+        "prediction_id": 59,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00",
+        "confidence": 0.9061660476140853,
+        "entropy": 0.27413386956962976,
+        "failure_risk": 0.0931615798913428,
+        "prediction": 9,
+        "true_label": 9,
+        "correct": 1
+    },
+    {
+        "prediction_id": 60,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00",
+        "confidence": 0.7711800205844839,
+        "entropy": 0.21144535807682346,
+        "failure_risk": 0.0846470190996065,
+        "prediction": 9,
+        "true_label": 9,
+        "correct": 1
+    },
+    {
+        "prediction_id": 61,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00",
+        "confidence": 0.21384885229106504,
+        "entropy": 1.0571773238422675,
+        "failure_risk": 0.6660145797881526,
+        "prediction": 4,
+        "true_label": 5,
+        "correct": 0
+    },
+    {
+        "prediction_id": 62,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00",
+        "confidence": 0.2984076142080071,
+        "entropy": 1.1861919872568445,
+        "failure_risk": 0.801357871106669,
+        "prediction": 5,
+        "true_label": 6,
+        "correct": 0
+    },
+    {
+        "prediction_id": 63,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00",
+        "confidence": 0.4127829067055515,
+        "entropy": 0.9391275558115127,
+        "failure_risk": 0.7044495228789572,
+        "prediction": 8,
+        "true_label": 8,
+        "correct": 1
+    },
+    {
+        "prediction_id": 64,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00",
+        "confidence": 0.34280816293569316,
+        "entropy": 1.274636183132873,
+        "failure_risk": 0.6647762359782782,
+        "prediction": 2,
+        "true_label": 3,
+        "correct": 0
+    },
+    {
+        "prediction_id": 65,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00",
+        "confidence": 0.3309382371794093,
+        "entropy": 0.9915047126133444,
+        "failure_risk": 0.9000375661365678,
+        "prediction": 1,
+        "true_label": 2,
+        "correct": 0
+    },
+    {
+        "prediction_id": 66,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00",
+        "confidence": 0.22477828539496889,
+        "entropy": 1.6592174564379776,
+        "failure_risk": 0.9207959431782851,
+        "prediction": 0,
+        "true_label": 1,
+        "correct": 0
+    },
+    {
+        "prediction_id": 67,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00",
+        "confidence": 0.4005064700683984,
+        "entropy": 1.6015297866941962,
+        "failure_risk": 0.8427449827986643,
+        "prediction": 6,
+        "true_label": 6,
+        "correct": 1
+    },
+    {
+        "prediction_id": 68,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00",
+        "confidence": 0.33401700898690934,
+        "entropy": 1.362800583171373,
+        "failure_risk": 0.9072716432367672,
+        "prediction": 7,
+        "true_label": 8,
+        "correct": 0
+    },
+    {
+        "prediction_id": 69,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00",
+        "confidence": 0.2962723740250884,
+        "entropy": 1.475606944113399,
+        "failure_risk": 0.7299389952502539,
+        "prediction": 0,
+        "true_label": 1,
+        "correct": 0
+    },
+    {
+        "prediction_id": 70,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00",
+        "confidence": 0.30422234214872124,
+        "entropy": 1.1093129464759863,
+        "failure_risk": 0.7602535430345384,
+        "prediction": 1,
+        "true_label": 2,
+        "correct": 0
+    },
+    {
+        "prediction_id": 71,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00",
+        "confidence": 0.2818738911031364,
+        "entropy": 1.2415176717542362,
+        "failure_risk": 0.8557230036367836,
+        "prediction": 2,
+        "true_label": 3,
+        "correct": 0
+    },
+    {
+        "prediction_id": 72,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00",
+        "confidence": 0.4290870048845445,
+        "entropy": 1.3328193854700707,
+        "failure_risk": 0.7485083615014066,
+        "prediction": 2,
+        "true_label": 3,
+        "correct": 0
+    },
+    {
+        "prediction_id": 73,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00",
+        "confidence": 0.4121401221934061,
+        "entropy": 1.4873286065040918,
+        "failure_risk": 0.8913175483841231,
+        "prediction": 5,
+        "true_label": 6,
+        "correct": 0
+    },
+    {
+        "prediction_id": 74,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00",
+        "confidence": 0.27203890354561544,
+        "entropy": 1.5614038460792616,
+        "failure_risk": 0.7107213779377155,
+        "prediction": 5,
+        "true_label": 6,
+        "correct": 0
+    },
+    {
+        "prediction_id": 75,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00",
+        "confidence": 0.4151797670814735,
+        "entropy": 1.0188925535713895,
+        "failure_risk": 0.8343139221625759,
+        "prediction": 6,
+        "true_label": 7,
+        "correct": 0
+    },
+    {
+        "prediction_id": 76,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00",
+        "confidence": 0.22112330470588007,
+        "entropy": 1.7423458404305636,
+        "failure_risk": 0.6912223790113406,
+        "prediction": 0,
+        "true_label": 1,
+        "correct": 0
+    },
+    {
+        "prediction_id": 77,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00",
+        "confidence": 0.4002210440212742,
+        "entropy": 1.4343138040197188,
+        "failure_risk": 0.8847872313888641,
+        "prediction": 9,
+        "true_label": 0,
+        "correct": 0
+    },
+    {
+        "prediction_id": 78,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00",
+        "confidence": 0.2633458384597968,
+        "entropy": 1.4310683058224782,
+        "failure_risk": 0.6785147592693204,
+        "prediction": 7,
+        "true_label": 8,
+        "correct": 0
+    },
+    {
+        "prediction_id": 79,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00",
+        "confidence": 0.2428228260231972,
+        "entropy": 1.4084555503251979,
+        "failure_risk": 0.8217291542101549,
+        "prediction": 4,
+        "true_label": 5,
+        "correct": 0
+    },
+    {
+        "prediction_id": 80,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00",
+        "confidence": 0.39098084750164697,
+        "entropy": 1.6193202448608601,
+        "failure_risk": 0.7976459646726287,
+        "prediction": 4,
+        "true_label": 5,
+        "correct": 0
+    },
+    {
+        "prediction_id": 81,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00",
+        "confidence": 0.43280905892252547,
+        "entropy": 1.0077602296510106,
+        "failure_risk": 0.6851310697700331,
+        "prediction": 7,
+        "true_label": 8,
+        "correct": 0
+    },
+    {
+        "prediction_id": 82,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00",
+        "confidence": 0.30465207519759485,
+        "entropy": 1.5968892745276588,
+        "failure_risk": 0.8513694239925778,
+        "prediction": 0,
+        "true_label": 1,
+        "correct": 0
+    },
+    {
+        "prediction_id": 83,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00",
+        "confidence": 0.4245916368403839,
+        "entropy": 1.586278932363587,
+        "failure_risk": 0.7311604822730527,
+        "prediction": 7,
+        "true_label": 7,
+        "correct": 1
+    },
+    {
+        "prediction_id": 84,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00",
+        "confidence": 0.23940291215624993,
+        "entropy": 1.0330050352879725,
+        "failure_risk": 0.9308382390127232,
+        "prediction": 3,
+        "true_label": 4,
+        "correct": 0
+    },
+    {
+        "prediction_id": 85,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00",
+        "confidence": 0.29582995569435244,
+        "entropy": 1.55671713780964,
+        "failure_risk": 0.81589791957587,
+        "prediction": 9,
+        "true_label": 0,
+        "correct": 0
+    },
+    {
+        "prediction_id": 86,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00",
+        "confidence": 0.3198423910311351,
+        "entropy": 1.2387235261327436,
+        "failure_risk": 0.9459894634772965,
+        "prediction": 9,
+        "true_label": 0,
+        "correct": 0
+    },
+    {
+        "prediction_id": 87,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00",
+        "confidence": 0.4377986650009603,
+        "entropy": 1.0066307194953372,
+        "failure_risk": 0.9051601037572348,
+        "prediction": 8,
+        "true_label": 8,
+        "correct": 1
+    },
+    {
+        "prediction_id": 88,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00",
+        "confidence": 0.34706449999230515,
+        "entropy": 1.5174867285949039,
+        "failure_risk": 0.6536908057665809,
+        "prediction": 6,
+        "true_label": 7,
+        "correct": 0
+    },
+    {
+        "prediction_id": 89,
+        "timestamp": "2026-12-18T13:54:40.193709+00:00",
+        "confidence": 0.4063498777990803,
+        "entropy": 1.165823122809681,
+        "failure_risk": 0.7875644245395653,
+        "prediction": 3,
+        "true_label": 3,
+        "correct": 1
+    },
+    {
+        "prediction_id": 90,
+        "timestamp": "2026-12-18T13:54:40.199383+00:00",
+        "confidence": 0.42961047387888857,
+        "entropy": 1.6031646318883643,
+        "failure_risk": 0.6831765232988332,
+        "prediction": 4,
+        "true_label": 5,
+        "correct": 0
+    },
+    {
+        "prediction_id": 91,
+        "timestamp": "2026-12-18T13:54:40.199383+00:00",
+        "confidence": 0.41980000607693635,
+        "entropy": 1.1555175940776352,
+        "failure_risk": 0.9010689738982814,
+        "prediction": 0,
+        "true_label": 1,
+        "correct": 0
+    },
+    {
+        "prediction_id": 92,
+        "timestamp": "2026-12-18T13:54:40.199383+00:00",
+        "confidence": 0.36642118402663426,
+        "entropy": 1.4851125140029173,
+        "failure_risk": 0.6771322180952398,
+        "prediction": 1,
+        "true_label": 2,
+        "correct": 0
+    },
+    {
+        "prediction_id": 93,
+        "timestamp": "2026-12-18T13:54:40.199383+00:00",
+        "confidence": 0.20724987580111737,
+        "entropy": 1.1167452522370325,
+        "failure_risk": 0.6929065625499905,
+        "prediction": 8,
+        "true_label": 8,
+        "correct": 1
+    },
+    {
+        "prediction_id": 94,
+        "timestamp": "2026-12-18T13:54:40.199383+00:00",
+        "confidence": 0.42765955678272133,
+        "entropy": 1.4906421353947412,
+        "failure_risk": 0.6608488131484089,
+        "prediction": 7,
+        "true_label": 7,
+        "correct": 1
+    },
+    {
+        "prediction_id": 95,
+        "timestamp": "2026-12-18T13:54:40.199383+00:00",
+        "confidence": 0.21291447925359974,
+        "entropy": 1.445332659882955,
+        "failure_risk": 0.8904445432578245,
+        "prediction": 9,
+        "true_label": 0,
+        "correct": 0
+    },
+    {
+        "prediction_id": 96,
+        "timestamp": "2026-12-18T13:54:40.200398+00:00",
+        "confidence": 0.2143079850383151,
+        "entropy": 1.6208674682775086,
+        "failure_risk": 0.9283386290516841,
+        "prediction": 2,
+        "true_label": 3,
+        "correct": 0
+    },
+    {
+        "prediction_id": 97,
+        "timestamp": "2026-12-18T13:54:40.200398+00:00",
+        "confidence": 0.3745301959946593,
+        "entropy": 1.654182196789845,
+        "failure_risk": 0.66204538986412,
+        "prediction": 4,
+        "true_label": 4,
+        "correct": 1
+    },
+    {
+        "prediction_id": 98,
+        "timestamp": "2026-12-18T13:54:40.200398+00:00",
+        "confidence": 0.3261327475482466,
+        "entropy": 1.5706693154959601,
+        "failure_risk": 0.8390035533729197,
+        "prediction": 2,
+        "true_label": 3,
+        "correct": 0
+    },
+    {
+        "prediction_id": 99,
+        "timestamp": "2026-12-18T13:54:40.200398+00:00",
+        "confidence": 0.23880324811027273,
+        "entropy": 1.5611589827416454,
+        "failure_risk": 0.7079124472606713,
+        "prediction": 0,
+        "true_label": 1,
+        "correct": 0
+    },
+    {
+        "prediction_id": 100,
+        "timestamp": "2026-12-18T13:54:40.200398+00:00",
+        "confidence": 0.4450511962246705,
+        "entropy": 1.4503892453793625,
+        "failure_risk": 0.6663500944973887,
+        "prediction": 2,
+        "true_label": 3,
+        "correct": 0
+    },
+    {
+        "prediction_id": 101,
+        "timestamp": "2026-12-18T13:54:40.200398+00:00",
+        "confidence": 0.7584701103160334,
+        "entropy": 0.4152437134100452,
+        "failure_risk": 0.22739457127515517,
+        "prediction": 4,
+        "true_label": 4,
+        "correct": 1
+    },
+    {
+        "prediction_id": 102,
+        "timestamp": "2026-12-18T13:54:40.200398+00:00",
+        "confidence": 0.7867066457760638,
+        "entropy": 0.4440081538662578,
+        "failure_risk": 0.16464016061462244,
+        "prediction": 1,
+        "true_label": 1,
+        "correct": 1
+    },
+    {
+        "prediction_id": 103,
+        "timestamp": "2026-12-18T13:54:40.200398+00:00",
+        "confidence": 0.8772816684215553,
+        "entropy": 0.3217239449875912,
+        "failure_risk": 0.08628256366626243,
+        "prediction": 2,
+        "true_label": 2,
+        "correct": 1
+    },
+    {
+        "prediction_id": 104,
+        "timestamp": "2026-12-18T13:54:40.200398+00:00",
+        "confidence": 0.8656034431615084,
+        "entropy": 0.35993278337671986,
+        "failure_risk": 0.21230828881132724,
+        "prediction": 9,
+        "true_label": 0,
+        "correct": 0
+    },
+    {
+        "prediction_id": 105,
+        "timestamp": "2026-12-18T13:54:40.200398+00:00",
+        "confidence": 0.7796877979840116,
+        "entropy": 0.3025058215340827,
+        "failure_risk": 0.15100859768519148,
+        "prediction": 9,
+        "true_label": 9,
+        "correct": 1
+    },
+    {
+        "prediction_id": 106,
+        "timestamp": "2026-12-18T13:54:40.200398+00:00",
+        "confidence": 0.776818921974553,
+        "entropy": 0.2334226637343772,
+        "failure_risk": 0.12617615094020784,
+        "prediction": 4,
+        "true_label": 4,
+        "correct": 1
+    },
+    {
+        "prediction_id": 107,
+        "timestamp": "2026-12-18T13:54:40.200398+00:00",
+        "confidence": 0.8721975094073257,
+        "entropy": 0.3403887352254789,
+        "failure_risk": 0.15295272414639255,
+        "prediction": 1,
+        "true_label": 1,
+        "correct": 1
+    },
+    {
+        "prediction_id": 108,
+        "timestamp": "2026-12-18T13:54:40.200398+00:00",
+        "confidence": 0.8676612496818016,
+        "entropy": 0.2451122733951714,
+        "failure_risk": 0.05901495856934093,
+        "prediction": 4,
+        "true_label": 4,
+        "correct": 1
+    },
+    {
+        "prediction_id": 109,
+        "timestamp": "2026-12-18T13:54:40.200398+00:00",
+        "confidence": 0.8448265350180341,
+        "entropy": 0.2176778604612633,
+        "failure_risk": 0.19311448328052894,
+        "prediction": 3,
+        "true_label": 3,
+        "correct": 1
+    },
+    {
+        "prediction_id": 110,
+        "timestamp": "2026-12-18T13:54:40.201910+00:00",
+        "confidence": 0.879589696440242,
+        "entropy": 0.3457299169563095,
+        "failure_risk": 0.12905353795601077,
+        "prediction": 5,
+        "true_label": 5,
+        "correct": 1
+    },
+    {
+        "prediction_id": 111,
+        "timestamp": "2026-12-18T13:54:40.201910+00:00",
+        "confidence": 0.8598288767199359,
+        "entropy": 0.27942545855396705,
+        "failure_risk": 0.2065031202352643,
+        "prediction": 5,
+        "true_label": 5,
+        "correct": 1
+    },
+    {
+        "prediction_id": 112,
+        "timestamp": "2026-12-18T13:54:40.201910+00:00",
+        "confidence": 0.897341137696444,
+        "entropy": 0.4159208660171123,
+        "failure_risk": 0.2802642993237979,
+        "prediction": 3,
+        "true_label": 3,
+        "correct": 1
+    },
+    {
+        "prediction_id": 113,
+        "timestamp": "2026-12-18T13:54:40.201910+00:00",
+        "confidence": 0.8540550229481138,
+        "entropy": 0.389961123229151,
+        "failure_risk": 0.12861267293605033,
+        "prediction": 5,
+        "true_label": 5,
+        "correct": 1
+    },
+    {
+        "prediction_id": 114,
+        "timestamp": "2026-12-18T13:54:40.201910+00:00",
+        "confidence": 0.7731713448670536,
+        "entropy": 0.1716177441218831,
+        "failure_risk": 0.2604983027598658,
+        "prediction": 8,
+        "true_label": 8,
+        "correct": 1
+    },
+    {
+        "prediction_id": 115,
+        "timestamp": "2026-12-18T13:54:40.201910+00:00",
+        "confidence": 0.8061222872267312,
+        "entropy": 0.25023901215046374,
+        "failure_risk": 0.09324861129789845,
+        "prediction": 7,
+        "true_label": 7,
+        "correct": 1
+    },
+    {
+        "prediction_id": 116,
+        "timestamp": "2026-12-18T13:54:40.201910+00:00",
+        "confidence": 0.7529365687120142,
+        "entropy": 0.398152027356206,
+        "failure_risk": 0.26413700589363953,
+        "prediction": 3,
+        "true_label": 3,
+        "correct": 1
+    },
+    {
+        "prediction_id": 117,
+        "timestamp": "2026-12-18T13:54:40.201910+00:00",
+        "confidence": 0.780722579812127,
+        "entropy": 0.3302521223835243,
+        "failure_risk": 0.07991813896622359,
+        "prediction": 5,
+        "true_label": 6,
+        "correct": 0
+    },
+    {
+        "prediction_id": 118,
+        "timestamp": "2026-12-18T13:54:40.202921+00:00",
+        "confidence": 0.9490928945167274,
+        "entropy": 0.3816314674063757,
+        "failure_risk": 0.12774037748019157,
+        "prediction": 3,
+        "true_label": 3,
+        "correct": 1
+    },
+    {
+        "prediction_id": 119,
+        "timestamp": "2026-12-18T13:54:40.202921+00:00",
+        "confidence": 0.8910812730968025,
+        "entropy": 0.2663525085490949,
+        "failure_risk": 0.21022215864653987,
+        "prediction": 3,
+        "true_label": 3,
+        "correct": 1
+    },
+    {
+        "prediction_id": 120,
+        "timestamp": "2026-12-18T13:54:40.202921+00:00",
+        "confidence": 0.8550176605934522,
+        "entropy": 0.19912539127748877,
+        "failure_risk": 0.09147671696913341,
+        "prediction": 0,
+        "true_label": 0,
+        "correct": 1
+    },
+    {
+        "prediction_id": 121,
+        "timestamp": "2026-12-18T13:54:40.202921+00:00",
+        "confidence": 0.9478266005367211,
+        "entropy": 0.31679082840853456,
+        "failure_risk": 0.25976743272042835,
+        "prediction": 8,
+        "true_label": 8,
+        "correct": 1
+    },
+    {
+        "prediction_id": 122,
+        "timestamp": "2026-12-18T13:54:40.202921+00:00",
+        "confidence": 0.8396491226508702,
+        "entropy": 0.26777181475257594,
+        "failure_risk": 0.07001232091154626,
+        "prediction": 9,
+        "true_label": 9,
+        "correct": 1
+    },
+    {
+        "prediction_id": 123,
+        "timestamp": "2026-12-18T13:54:40.202921+00:00",
+        "confidence": 0.8367558054645186,
+        "entropy": 0.2907980802571204,
+        "failure_risk": 0.08766824345331005,
+        "prediction": 3,
+        "true_label": 4,
+        "correct": 0
+    },
+    {
+        "prediction_id": 124,
+        "timestamp": "2026-12-18T13:54:40.202921+00:00",
+        "confidence": 0.7589298177948558,
+        "entropy": 0.21985568548311188,
+        "failure_risk": 0.12301483257863209,
+        "prediction": 1,
+        "true_label": 1,
+        "correct": 1
+    },
+    {
+        "prediction_id": 125,
+        "timestamp": "2026-12-18T13:54:40.202921+00:00",
+        "confidence": 0.8672890346029591,
+        "entropy": 0.2979869927552,
+        "failure_risk": 0.07102883363922051,
+        "prediction": 2,
+        "true_label": 2,
+        "correct": 1
+    },
+    {
+        "prediction_id": 126,
+        "timestamp": "2026-12-18T13:54:40.203921+00:00",
+        "confidence": 0.8775177400956917,
+        "entropy": 0.34474471504028237,
+        "failure_risk": 0.21755081383783875,
+        "prediction": 2,
+        "true_label": 2,
+        "correct": 1
+    },
+    {
+        "prediction_id": 127,
+        "timestamp": "2026-12-18T13:54:40.203921+00:00",
+        "confidence": 0.7616216963442894,
+        "entropy": 0.25998251547978374,
+        "failure_risk": 0.1848818588154197,
+        "prediction": 8,
+        "true_label": 9,
+        "correct": 0
+    },
+    {
+        "prediction_id": 128,
+        "timestamp": "2026-12-18T13:54:40.203921+00:00",
+        "confidence": 0.8465145017174588,
+        "entropy": 0.38058827683781377,
+        "failure_risk": 0.2630038792202923,
+        "prediction": 3,
+        "true_label": 3,
+        "correct": 1
+    },
+    {
+        "prediction_id": 129,
+        "timestamp": "2026-12-18T13:54:40.203921+00:00",
+        "confidence": 0.93191044877427,
+        "entropy": 0.3261371821610942,
+        "failure_risk": 0.2625685747084304,
+        "prediction": 3,
+        "true_label": 3,
+        "correct": 1
+    },
+    {
+        "prediction_id": 130,
+        "timestamp": "2026-12-18T13:54:40.203921+00:00",
+        "confidence": 0.8562822082009155,
+        "entropy": 0.18149391476882118,
+        "failure_risk": 0.14963812667538517,
+        "prediction": 3,
+        "true_label": 4,
+        "correct": 0
+    },
+    {
+        "prediction_id": 131,
+        "timestamp": "2026-12-18T13:54:40.203921+00:00",
+        "confidence": 0.8761664480729484,
+        "entropy": 0.20325197473109025,
+        "failure_risk": 0.13471390890240126,
+        "prediction": 3,
+        "true_label": 3,
+        "correct": 1
+    },
+    {
+        "prediction_id": 132,
+        "timestamp": "2026-12-18T13:54:40.204922+00:00",
+        "confidence": 0.9354920917008053,
+        "entropy": 0.28446219847706145,
+        "failure_risk": 0.12688376810519653,
+        "prediction": 1,
+        "true_label": 1,
+        "correct": 1
+    },
+    {
+        "prediction_id": 133,
+        "timestamp": "2026-12-18T13:54:40.204922+00:00",
+        "confidence": 0.7514628912586031,
+        "entropy": 0.23340663198024414,
+        "failure_risk": 0.22575836642472313,
+        "prediction": 5,
+        "true_label": 6,
+        "correct": 0
+    },
+    {
+        "prediction_id": 134,
+        "timestamp": "2026-12-18T13:54:40.204922+00:00",
+        "confidence": 0.8740715419316087,
+        "entropy": 0.2932517620883198,
+        "failure_risk": 0.24035814079600193,
+        "prediction": 6,
+        "true_label": 7,
+        "correct": 0
+    },
+    {
+        "prediction_id": 135,
+        "timestamp": "2026-12-18T13:54:40.204922+00:00",
+        "confidence": 0.8941391893436703,
+        "entropy": 0.43896336706481387,
+        "failure_risk": 0.2455012926845443,
+        "prediction": 4,
+        "true_label": 4,
+        "correct": 1
+    },
+    {
+        "prediction_id": 136,
+        "timestamp": "2026-12-18T13:54:40.204922+00:00",
+        "confidence": 0.8964827005987575,
+        "entropy": 0.2820266098582106,
+        "failure_risk": 0.18827595060281882,
+        "prediction": 8,
+        "true_label": 8,
+        "correct": 1
+    },
+    {
+        "prediction_id": 137,
+        "timestamp": "2026-12-18T13:54:40.204922+00:00",
+        "confidence": 0.9439630233411138,
+        "entropy": 0.44537342442948746,
+        "failure_risk": 0.12205706137197632,
+        "prediction": 8,
+        "true_label": 8,
+        "correct": 1
+    },
+    {
+        "prediction_id": 138,
+        "timestamp": "2026-12-18T13:54:40.204922+00:00",
+        "confidence": 0.8192985722626097,
+        "entropy": 0.1871609324592663,
+        "failure_risk": 0.06023674007142994,
+        "prediction": 7,
+        "true_label": 7,
+        "correct": 1
+    },
+    {
+        "prediction_id": 139,
+        "timestamp": "2026-12-18T13:54:40.204922+00:00",
+        "confidence": 0.8479399483633812,
+        "entropy": 0.4456620508484779,
+        "failure_risk": 0.16624336404841328,
+        "prediction": 3,
+        "true_label": 3,
+        "correct": 1
+    },
+    {
+        "prediction_id": 140,
+        "timestamp": "2026-12-18T13:54:40.205922+00:00",
+        "confidence": 0.9087364301119945,
+        "entropy": 0.17544578169354963,
+        "failure_risk": 0.18886542753444097,
+        "prediction": 9,
+        "true_label": 9,
+        "correct": 1
+    },
+    {
+        "prediction_id": 141,
+        "timestamp": "2026-12-18T13:54:40.205922+00:00",
+        "confidence": 0.9349403334439776,
+        "entropy": 0.39677492718522955,
+        "failure_risk": 0.05924268180029356,
+        "prediction": 0,
+        "true_label": 0,
+        "correct": 1
+    },
+    {
+        "prediction_id": 142,
+        "timestamp": "2026-12-18T13:54:40.205922+00:00",
+        "confidence": 0.7718564582229116,
+        "entropy": 0.35259168860024526,
+        "failure_risk": 0.22831454907792453,
+        "prediction": 3,
+        "true_label": 4,
+        "correct": 0
+    },
+    {
+        "prediction_id": 143,
+        "timestamp": "2026-12-18T13:54:40.206921+00:00",
+        "confidence": 0.9230913096111325,
+        "entropy": 0.37182944054295297,
+        "failure_risk": 0.250217898026658,
+        "prediction": 3,
+        "true_label": 3,
+        "correct": 1
+    },
+    {
+        "prediction_id": 144,
+        "timestamp": "2026-12-18T13:54:40.206921+00:00",
+        "confidence": 0.8743795546750491,
+        "entropy": 0.40743759138744695,
+        "failure_risk": 0.05112503123491478,
+        "prediction": 0,
+        "true_label": 0,
+        "correct": 1
+    },
+    {
+        "prediction_id": 145,
+        "timestamp": "2026-12-18T13:54:40.206921+00:00",
+        "confidence": 0.8854574798728794,
+        "entropy": 0.15888218673858395,
+        "failure_risk": 0.150338889388347,
+        "prediction": 6,
+        "true_label": 6,
+        "correct": 1
+    },
+    {
+        "prediction_id": 146,
+        "timestamp": "2026-12-18T13:54:40.206921+00:00",
+        "confidence": 0.7975316726721194,
+        "entropy": 0.4058343388895739,
+        "failure_risk": 0.13700785585237857,
+        "prediction": 8,
+        "true_label": 9,
+        "correct": 0
+    },
+    {
+        "prediction_id": 147,
+        "timestamp": "2026-12-18T13:54:40.206921+00:00",
+        "confidence": 0.8097887302237811,
+        "entropy": 0.3270960752649447,
+        "failure_risk": 0.1492350169369585,
+        "prediction": 1,
+        "true_label": 2,
+        "correct": 0
+    },
+    {
+        "prediction_id": 148,
+        "timestamp": "2026-12-18T13:54:40.206921+00:00",
+        "confidence": 0.7875187363878983,
+        "entropy": 0.17544347737072893,
+        "failure_risk": 0.1354817346364151,
+        "prediction": 2,
+        "true_label": 2,
+        "correct": 1
+    },
+    {
+        "prediction_id": 149,
+        "timestamp": "2026-12-18T13:54:40.206921+00:00",
+        "confidence": 0.9114863211952563,
+        "entropy": 0.44962301102002944,
+        "failure_risk": 0.12409051425279123,
+        "prediction": 7,
+        "true_label": 7,
+        "correct": 1
+    },
+    {
+        "prediction_id": 150,
+        "timestamp": "2026-12-18T13:54:40.206921+00:00",
+        "confidence": 0.8649743859246067,
+        "entropy": 0.4492740111788752,
+        "failure_risk": 0.22522025253016464,
+        "prediction": 4,
+        "true_label": 4,
+        "correct": 1
+    }
+]

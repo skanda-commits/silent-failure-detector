@@ -1,0 +1,8 @@
+{
+    "low_confidence": 0.3666476309299469,
+    "entropy": 0.17704470455646515,
+    "stochastic_disagreement": 0.15720106661319733,
+    "embedding_distance": 0.1045510396361351,
+    "mc_dropout_variance": 0.0984320119023323,
+    "mahalanobis_distance": 0.0961235910654068
+}
