@@ -1,0 +1,12 @@
+{
+    "phase": 9,
+    "cnn_architecture": "DeeperCNN",
+    "watchdog_model": "XGBoost",
+    "threshold": 0.4923475682735443,
+    "optimization_metric": "F2-score",
+    "beta": 2,
+    "calibration_samples": 1500,
+    "calibration_failures": 140,
+    "random_seed": 42,
+    "official_test_set_used": false
+}

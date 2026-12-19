@@ -1,0 +1,12 @@
+{
+    "experiment": "Phase 9 DeeperCNN reference embeddings",
+    "random_seed": 42,
+    "reference_partition": "cnn_train",
+    "reference_samples_available": 40000,
+    "reference_embeddings_used": 10000,
+    "embedding_dimensions": 256,
+    "distance_metric": "euclidean",
+    "mahalanobis_estimator": "LedoitWolf",
+    "cnn_checkpoint": "/content/silent-failure-detector/artifacts/phase8/deeper_cnn_phase8_best.pt",
+    "official_test_set_used": false
+}

@@ -1,0 +1,54 @@
+{
+    "phase": 9,
+    "model": "XGBoost Watchdog",
+    "cnn_architecture": "DeeperCNN",
+    "random_seed": 42,
+    "training_samples": 3000,
+    "validation_samples": 1500,
+    "training_failures": 320,
+    "validation_failures": 138,
+    "diagnostic_threshold": 0.5,
+    "accuracy": 0.848,
+    "balanced_accuracy": 0.8251292855774756,
+    "precision": 0.3548387096774194,
+    "recall": 0.7971014492753623,
+    "f1_score": 0.49107142857142855,
+    "f2_score": 0.6380510440835266,
+    "roc_auc": 0.8996839685883931,
+    "pr_auc": 0.41315750542542257,
+    "false_positive_rate": 0.14684287812041116,
+    "confusion_matrix": [
+        [
+            1162,
+            200
+        ],
+        [
+            28,
+            110
+        ]
+    ],
+    "true_negative": 1162,
+    "false_positive": 200,
+    "false_negative": 28,
+    "true_positive": 110,
+    "feature_names": [
+        "entropy",
+        "low_confidence",
+        "mc_dropout_variance",
+        "stochastic_disagreement",
+        "embedding_distance",
+        "mahalanobis_distance"
+    ],
+    "feature_importance": {
+        "entropy": 0.33815452456474304,
+        "low_confidence": 0.3210596442222595,
+        "mc_dropout_variance": 0.15057887136936188,
+        "stochastic_disagreement": 0.04428301006555557,
+        "embedding_distance": 0.06854793429374695,
+        "mahalanobis_distance": 0.07737601548433304
+    },
+    "training_dataset": "/content/silent-failure-detector/artifacts/phase9/watchdog_train_data_phase9.npz",
+    "validation_dataset": "/content/silent-failure-detector/artifacts/phase9/watchdog_validation_data_phase9.npz",
+    "calibration_dataset_used": false,
+    "official_test_set_used": false
+}

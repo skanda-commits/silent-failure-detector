@@ -1,0 +1,28 @@
+{
+    "phase": 9,
+    "threshold": 0.4923475682735443,
+    "optimization_metric": "F2-score",
+    "accuracy": 0.85,
+    "balanced_accuracy": 0.8307773109243697,
+    "precision": 0.3633440514469453,
+    "recall": 0.8071428571428572,
+    "f2_score": 0.6486796785304249,
+    "false_positive_rate": 0.14558823529411766,
+    "confusion_matrix": [
+        [
+            1162,
+            198
+        ],
+        [
+            27,
+            113
+        ]
+    ],
+    "true_negative": 1162,
+    "false_positive": 198,
+    "false_negative": 27,
+    "true_positive": 113,
+    "calibration_samples": 1500,
+    "calibration_failures": 140,
+    "official_test_set_used": false
+}

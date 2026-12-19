@@ -1,0 +1,43 @@
+{
+    "experiment": "Phase 9 DeeperCNN watchdog data generation",
+    "random_seed": 42,
+    "cnn_architecture": "DeeperCNN",
+    "cnn_checkpoint": "/content/silent-failure-detector/artifacts/phase8/deeper_cnn_phase8_best.pt",
+    "cnn_checkpoint_epoch": 27,
+    "embedding_dimensions": 256,
+    "reference_embeddings_used": 10000,
+    "monitoring_features": [
+        "entropy",
+        "low_confidence",
+        "mc_dropout_variance",
+        "stochastic_disagreement",
+        "embedding_distance",
+        "mahalanobis_distance"
+    ],
+    "mc_dropout_passes": 8,
+    "batch_size": 128,
+    "training": {
+        "samples": 3000,
+        "correct_predictions": 2680,
+        "incorrect_predictions": 320,
+        "failure_rate_percent": 10.666666666666666
+    },
+    "validation": {
+        "samples": 1500,
+        "correct_predictions": 1362,
+        "incorrect_predictions": 138,
+        "failure_rate_percent": 9.2
+    },
+    "calibration": {
+        "samples": 1500,
+        "correct_predictions": 1360,
+        "incorrect_predictions": 140,
+        "failure_rate_percent": 9.333333333333334
+    },
+    "failure_label_definition": {
+        "0": "CNN prediction is correct",
+        "1": "CNN prediction is incorrect"
+    },
+    "mc_dropout_batchnorm_policy": "Dropout enabled; BatchNorm kept in evaluation mode.",
+    "official_cifar10_test_used": false
+}
